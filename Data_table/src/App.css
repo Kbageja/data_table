@@ -1,0 +1,76 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.app-container {
+  padding: 2rem;
+  background-color: #f9fafb; /* light background */
+  min-height: 100vh;
+}
+
+.app-container h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: black;
+  text-align: center;
+}
+
+.custom-paginator {
+  background: transparent;
+}
+
+.custom-paginator .p-paginator-pages .p-paginator-page {
+  background-color: white;
+  color: #333;
+  border: 1px solid #ddd;
+  margin: 0 2px;
+}
+
+.custom-paginator .p-paginator-pages .p-paginator-page:hover {
+  background-color: #f8f9fa;
+}
+
+.custom-paginator .p-paginator-pages .p-paginator-page.p-highlight {
+  background-color: white;
+  color: #3b82f6;
+  border-color: #3b82f6;
+  font-weight: bold;
+}
+
+.custom-paginator .p-paginator-first,
+.custom-paginator .p-paginator-prev,
+.custom-paginator .p-paginator-next,
+.custom-paginator .p-paginator-last {
+  background-color: white;
+  color: #333;
+  border: 1px solid #ddd;
+  margin: 0 2px;
+}
+
+.custom-paginator .p-paginator-first:hover,
+.custom-paginator .p-paginator-prev:hover,
+.custom-paginator .p-paginator-next:hover,
+.custom-paginator .p-paginator-last:hover {
+  background-color: #f8f9fa;
+}
+
+.p-inputtext{
+  padding: 10px;
+
+}
+.modal-button{
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  width:3px;
+  height: 3px;
+  font-weight: 800;
+
+}
